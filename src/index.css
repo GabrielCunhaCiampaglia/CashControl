@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CONFIGURAÇÃO DO CORPO (Sua original) */
+body {
+  background-color: #0f172a; /* Slate 950 */
+  margin: 0;
+  font-family: sans-serif;
+  color: white; /* Garante texto branco padrão */
+}
+
+/* --- TRUQUES PARA O DARK MODE --- */
+
+/* 1. Força o calendário nativo (popup) a ser escuro */
+:root {
+  color-scheme: dark;
+}
+
+/* 2. Remove o ícone feio padrão do input date para usarmos o nosso (Lucide) */
+input[type='date']::-webkit-calendar-picker-indicator {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* 3. Barra de rolagem escura para combinar com o app */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}

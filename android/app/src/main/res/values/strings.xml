@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CashControl</string>
+    <string name="title_activity_main">CashControl</string>
+    <string name="package_name">com.cashcontrol.app</string>
+    <string name="custom_url_scheme">com.cashcontrol.app</string>
+</resources>
